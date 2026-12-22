@@ -1,0 +1,7 @@
+*.zip
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+Case001_results/
+session.txt
